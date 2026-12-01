@@ -1,6 +1,6 @@
 {
   "version": "15.1",
-  "generatedAt": "2026-11-01T08:45:08.921Z",
+  "generatedAt": "2026-12-01T18:41:38.171Z",
   "emojis": [
     {
       "emoji": "!",
@@ -6506,33 +6506,6 @@
         ":slot_machine:"
       ],
       "unicode": "U+1F3B0",
-      "version": "6.0"
-    },
-    {
-      "emoji": "🎱",
-      "code": ":pool_8_ball:",
-      "name": "boule de billard",
-      "nameEn": "pool 8 ball",
-      "category": "Animals & Nature",
-      "subcategory": "",
-      "keywords": [
-        "8",
-        "billard",
-        "boule de billard",
-        "boule magique",
-        "huit",
-        "jeu",
-        "pool",
-        "8ball",
-        "ball",
-        "billiard",
-        "eight",
-        "game"
-      ],
-      "aliases": [
-        ":pool_8_ball:"
-      ],
-      "unicode": "U+1F3B1",
       "version": "6.0"
     },
     {
@@ -35640,6 +35613,35 @@
       "version": "11.0"
     },
     {
+      "emoji": "🧴",
+      "code": ":lotion_bottle:",
+      "name": "bouteille de lotion",
+      "nameEn": "lotion bottle",
+      "category": "Smileys & Emotion",
+      "subcategory": "",
+      "keywords": [
+        "après-shampoing",
+        "bouteille de lotion",
+        "crème hydratante",
+        "crème pour le corps",
+        "crème solaire",
+        "flacon",
+        "hydratant",
+        "lotion",
+        "shampoing",
+        "shampooing",
+        "bottle",
+        "moisturizer",
+        "shampoo",
+        "sunscreen"
+      ],
+      "aliases": [
+        ":lotion_bottle:"
+      ],
+      "unicode": "U+1F9F4",
+      "version": "11.0"
+    },
+    {
       "emoji": "🧵",
       "code": ":thread:",
       "name": "bobine de fil",
@@ -49504,29 +49506,6 @@
       "version": "6.0"
     },
     {
-      "emoji": "⪚",
-      "code": ":doubleline_equal_greaterthan:",
-      "name": "égal en deux lignes ou supérieur à",
-      "nameEn": "double-line equal greater-than",
-      "category": "Symbols",
-      "subcategory": "",
-      "keywords": [
-        "égal en deux lignes ou supérieur à",
-        "inégalité",
-        "mathématiques",
-        "double-line",
-        "equal",
-        "greater-than",
-        "inequality",
-        "mathematics"
-      ],
-      "aliases": [
-        ":doubleline_equal_greaterthan:"
-      ],
-      "unicode": "U+2A9A",
-      "version": "6.0"
-    },
-    {
       "emoji": "⪺",
       "code": ":succeeds_above_not_almost_equal:",
       "name": "suit sur non presque égal à",
@@ -50213,12 +50192,18 @@
     {
       "emoji": "���",
       "code": ":horse:",
-      "name": "approximativement égal à ou image de",
+      "name": "boule de billard",
       "nameEn": "horse",
       "category": "Symbols",
       "subcategory": "",
       "keywords": [
-        "approximativement égal à ou image de",
+        "8",
+        "billard",
+        "boule de billard",
+        "boule magique",
+        "huit",
+        "jeu",
+        "pool",
         "animal",
         "equestrian",
         "farm",
@@ -50238,14 +50223,14 @@
       "id": "smileys-and-emotion",
       "name": "Smileys & Emotion",
       "icon": "😀",
-      "count": 412,
+      "count": 413,
       "order": 1
     },
     {
       "id": "animals-and-nature",
       "name": "Animals & Nature",
       "icon": "🐵",
-      "count": 718,
+      "count": 717,
       "order": 3
     },
     {
@@ -50266,7 +50251,7 @@
       "id": "symbols",
       "name": "Symbols",
       "icon": "🔣",
-      "count": 599,
+      "count": 598,
       "order": 8
     }
   ]
