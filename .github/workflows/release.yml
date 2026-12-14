@@ -85,7 +85,7 @@ jobs:
 
     - name: 📊 Generate detailed changelog from PRs
       id: detailed_changelog
-      uses: mikepenz/release-changelog-builder-action@aa013739bbc8e7067dbbecd4525ff11aeb51a84b
+      uses: mikepenz/release-changelog-builder-action@fd5e5bd95bc816fdb5da704f80acfdb18895aca6
       with:
         outputFile: CHANGELOG.md
         configurationJson: |
