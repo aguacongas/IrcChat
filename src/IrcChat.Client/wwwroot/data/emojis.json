@@ -1,6 +1,6 @@
 {
   "version": "15.1",
-  "generatedAt": "2026-12-01T18:41:38.171Z",
+  "generatedAt": "2027-01-01T09:20:35.909Z",
   "emojis": [
     {
       "emoji": "!",
@@ -6506,6 +6506,33 @@
         ":slot_machine:"
       ],
       "unicode": "U+1F3B0",
+      "version": "6.0"
+    },
+    {
+      "emoji": "🎱",
+      "code": ":pool_8_ball:",
+      "name": "boule de billard",
+      "nameEn": "pool 8 ball",
+      "category": "Animals & Nature",
+      "subcategory": "",
+      "keywords": [
+        "8",
+        "billard",
+        "boule de billard",
+        "boule magique",
+        "huit",
+        "jeu",
+        "pool",
+        "8ball",
+        "ball",
+        "billiard",
+        "eight",
+        "game"
+      ],
+      "aliases": [
+        ":pool_8_ball:"
+      ],
+      "unicode": "U+1F3B1",
       "version": "6.0"
     },
     {
@@ -49506,6 +49533,29 @@
       "version": "6.0"
     },
     {
+      "emoji": "⪚",
+      "code": ":doubleline_equal_greaterthan:",
+      "name": "égal en deux lignes ou supérieur à",
+      "nameEn": "double-line equal greater-than",
+      "category": "Symbols",
+      "subcategory": "",
+      "keywords": [
+        "égal en deux lignes ou supérieur à",
+        "inégalité",
+        "mathématiques",
+        "double-line",
+        "equal",
+        "greater-than",
+        "inequality",
+        "mathematics"
+      ],
+      "aliases": [
+        ":doubleline_equal_greaterthan:"
+      ],
+      "unicode": "U+2A9A",
+      "version": "6.0"
+    },
+    {
       "emoji": "⪺",
       "code": ":succeeds_above_not_almost_equal:",
       "name": "suit sur non presque égal à",
@@ -50192,18 +50242,12 @@
     {
       "emoji": "���",
       "code": ":horse:",
-      "name": "boule de billard",
+      "name": "approximativement égal à ou image de",
       "nameEn": "horse",
       "category": "Symbols",
       "subcategory": "",
       "keywords": [
-        "8",
-        "billard",
-        "boule de billard",
-        "boule magique",
-        "huit",
-        "jeu",
-        "pool",
+        "approximativement égal à ou image de",
         "animal",
         "equestrian",
         "farm",
@@ -50230,7 +50274,7 @@
       "id": "animals-and-nature",
       "name": "Animals & Nature",
       "icon": "🐵",
-      "count": 717,
+      "count": 718,
       "order": 3
     },
     {
@@ -50251,7 +50295,7 @@
       "id": "symbols",
       "name": "Symbols",
       "icon": "🔣",
-      "count": 598,
+      "count": 599,
       "order": 8
     }
   ]
